@@ -1,0 +1,13 @@
+import random
+
+num_list = []
+
+for i in range(10):
+    num_list.append(random.randint(1, 100))
+
+max_num = max(num_list)
+min_num = min(num_list)
+
+print("List of random numbers:", num_list)
+print("Max number:", max_num)
+print("Min number:", min_num)
